@@ -1,0 +1,988 @@
+{
+	"id": "3aca27b4-d051-4e88-87ed-f71b50a82f05",
+	"name": "explore-section-env.sandbox",
+	"values": [
+		{
+			"key": "Token",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3MzYyNTUxMjYsImlhdCI6MTczNjI1NDIyNiwianRpIjoiMjhkZmQ3MjItZTdhMC00NWMyLTg3NGYtOWI1Njc0YjhkOTE3IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjQ1NzExODE1LWMwZWYtNGI1NC1iYTE2LWU2NGNjZmMxOWNmOCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiMjI4NzNiZGYtNDgwNC00MzgwLWE0ZDQtNGU0MzY5ZDQ5NmNjIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsImRlZmF1bHQtcm9sZXMtc2FzYWkiLCJzYXNhaS1wYXktZ3Vlc3QiXX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIG1pZDEgcHJvZmlsZSIsInNpZCI6IjIyODczYmRmLTQ4MDQtNDM4MC1hNGQ0LTRlNDM2OWQ0OTZjYyIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJuYW1lIjoiU2FzYWlQYXlHdWVzdFVzZXIiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjQ1NDM1MzItM2RlZS00M2JjLWI0MmUtZDZiNTAzZjdmYmRiIiwiZ2l2ZW5fbmFtZSI6IlNhc2FpUGF5R3Vlc3RVc2VyIiwiZW1haWwiOiJpeGp0d3dhYXhzQGR1bW15LmNvbSJ9.MLGmhCGpEOdCm3_JgiLSz53Ufvtobo1Op8klOlbCGKODLctfUKzc0_B_4H2DTvXnUeeO0oPoEHtQyYvkm8a5M1FpYDuiZpWk3YwXBMbRtJ1PhNrhZ2_uIseeAITTP6P9k5kYNjobD2HGqbPJpTFB_wGJgUBrL4g7ujpi9XReRjZXH9foOdp2SQ7CjZftOA84MXxJab8RG5Hz_jYZfkOFr17lHnsxv6Zs94rIsBu8xSmpjCj10peYd5mDlwM4Q1JxHh61jxiHI4PZ7ssHn10udYiV-IwDKyT_MuaN-6oQtzW2Xg8Py9O9_zzkyvUgzgu3SaXD83iEsPTkarrbpH7MSw",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "bff-url",
+			"value": "https://sandbox.sasaipaymentgateway.com/bff",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-username",
+			"value": "64543532-3dee-43bc-b42e-d6b503f7fbdb",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-tenantId",
+			"value": "sasai",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-clientId",
+			"value": "sasai-pay-client",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-password",
+			"value": "iW8I*0bZ",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "otp",
+			"value": "123456",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "signupLoginPurpose",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileOTPviaSMS",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileOTPviaWhatsapp",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "resetPinPurpose",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "verify-pin",
+			"value": "2580",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "otpMode",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "user1MobileNumber",
+			"value": "789000789",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "forgetPinPurpose",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "verify-newpin",
+			"value": "123123",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerDeviceId",
+			"value": "9a5df060-b88a-11ef-8d2c-d170454a4aa2",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryDeviceId",
+			"value": "26EA155D-0EFB-4689-80D2-C53C06578F36",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "sandbox-url",
+			"value": "https://sandbox.sasaipaymentgateway.com",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeZW",
+			"value": "+263",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "user2CustomerId",
+			"value": "65e5aeac-c53f-4630-ae90-4041df86acb4",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "X5s8T0KOVcEaN0vmuqka",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "userReferenceId",
+			"value": "d49e4f7c-adf7-480e-8464-4c38f2c2e49d",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "otpReferenceId",
+			"value": "6eec4bd6-96e0-44c0-8c9c-7394774021a8",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "userToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3MzYzMjEwNjAsImlhdCI6MTczNjMyMDE2MCwianRpIjoiNGFlY2JmNGYtMzNlZi00Mzc4LTkyMzUtOTc3NjhlNjBhZDM1IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6ImQwZjRlMGRkLTE3NDQtNDM4OS1hZTUyLTMxYzRlZWRjZDk2NSIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiZGE1MDU4NTMtMTFkYS00NzJjLWE2YTMtZGNlNzI4ZTE3MjRiIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsInNhc2FpLWV4cGxvcmUtY29ucGx1cy11c2VyIiwic2FzYWktcGF5LXVzZXIiLCJzYXNhaS1leHBsb3JlLWNvbi11c2VyIiwiZGVmYXVsdC1yb2xlcy1zYXNhaSJdfSwic2NvcGUiOiJvcGVuaWQgZW1haWwgbWlkMSBwcm9maWxlIiwic2lkIjoiZGE1MDU4NTMtMTFkYS00NzJjLWE2YTMtZGNlNzI4ZTE3MjRiIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiWlciLCJuYW1lIjoiUmhvZGVzaWFuIFVzZXIgUmhvZGVzaWFuIFVzZXIiLCJjdXN0b21lcklkIjoiN2MzNzI3ZTMtODQwOC00NmQxLWIxYzUtOTI5ZWU4NDcxNWQ3IiwidGVuYW50SWQiOiJzYXNhaSIsIm1pZCI6IjUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyIsInByZWZlcnJlZF91c2VybmFtZSI6IjdjMzcyN2UzLTg0MDgtNDZkMS1iMWM1LTkyOWVlODQ3MTVkNyIsImdpdmVuX25hbWUiOiJSaG9kZXNpYW4gVXNlciIsImZhbWlseV9uYW1lIjoiUmhvZGVzaWFuIFVzZXIifQ.FjxUj6he3EEciu8fpTTxI957iR51vXXCmWGNqlIwIwx_0bD3RPKN5lQj2DpGPR2NzY2fW0O-MjNzOD5aQ6_5Ldfv0ay47j-HZ9JhhR1zfGPSNxHUyx_w0ykpEVNQCNzRwxYyB63dgT81akPdWNPtZ_p_FTnkiOPlkX33xu0R33-Hqg3h2oVGid6kcXdM37pQRhhVxYlXrxA6c2fRPYlVam3yYtdMA2iF4AnkGUMMFpSRUG2RnQBXigOuMz9oIwI3YyI166_GMfs-arE3iB6rXnY8NNIz-i7fE_k50xUZ-TTug_G0Sh6ydb4lknZsWgzzNOiia-IDkVuHgtjnKEJzbA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "refreshToken",
+			"value": "eyJhbGciOiJIUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIzY2M5MmNjNy0xYWJmLTRiYzQtOWFkZi01YjlkYTU1NGM3YzkifQ.eyJleHAiOjE3Mzg5MTIxNjgsImlhdCI6MTczNjMyMDE2OCwianRpIjoiZGU0NGNmZWItOGM4ZS00MGRkLTkxMmEtZDIwZjRmY2RmODlmIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwic3ViIjoiNGIyOGM4YTctZTExMy00ODAxLWIwYzUtOGZiYWM5NjMzNmEzIiwidHlwIjoiUmVmcmVzaCIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiM2I0YTVkMDYtNjJjOC00Zjk3LTllNDktMjE0MzYyOGI5ZTU5Iiwic2NvcGUiOiJvcGVuaWQgZW1haWwgbWlkMSBwcm9maWxlIiwic2lkIjoiM2I0YTVkMDYtNjJjOC00Zjk3LTllNDktMjE0MzYyOGI5ZTU5In0.FYMPDgkYMHlCqd4KzDwAeb_OBdKlAjP7CtcXyMxdmTk",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "user1CustomerId",
+			"value": "7c3727e3-8408-46d1-b1c5-929ee84715d7",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "postId",
+			"value": "677e24a1bfce0d71fdb3d5d0",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "activityId",
+			"value": "8de2d580-fd7c-11ef-8080-80003129d917",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "storyId",
+			"value": "fcfa6a00-ccf8-11ef-8080-80007f6dd33b",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryUserReferenceId",
+			"value": "476bdafc-11a9-44ba-a20e-446fc005ea16",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "userToken2",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3MzYzMjEwNjgsImlhdCI6MTczNjMyMDE2OCwianRpIjoiZmRiYWI2MDItZjdlOS00NDM4LTk4Y2ItZTRjNjFkNWJiZjg5IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjRiMjhjOGE3LWUxMTMtNDgwMS1iMGM1LThmYmFjOTYzMzZhMyIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiM2I0YTVkMDYtNjJjOC00Zjk3LTllNDktMjE0MzYyOGI5ZTU5IiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsInNhc2FpLWV4cGxvcmUtY29ucGx1cy11c2VyIiwic2FzYWktcGF5LXVzZXIiLCJzYXNhaS1leHBsb3JlLWNvbi11c2VyIiwiZGVmYXVsdC1yb2xlcy1zYXNhaSJdfSwic2NvcGUiOiJvcGVuaWQgZW1haWwgbWlkMSBwcm9maWxlIiwic2lkIjoiM2I0YTVkMDYtNjJjOC00Zjk3LTllNDktMjE0MzYyOGI5ZTU5IiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiWlciLCJuYW1lIjoiU2hhbXMgU2hhbXMiLCJjdXN0b21lcklkIjoiNjVlNWFlYWMtYzUzZi00NjMwLWFlOTAtNDA0MWRmODZhY2I0IiwidGVuYW50SWQiOiJzYXNhaSIsIm1pZCI6IjUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyIsInByZWZlcnJlZF91c2VybmFtZSI6IjY1ZTVhZWFjLWM1M2YtNDYzMC1hZTkwLTQwNDFkZjg2YWNiNCIsImdpdmVuX25hbWUiOiJTaGFtcyIsImZhbWlseV9uYW1lIjoiU2hhbXMiLCJlbWFpbCI6InZhY29oZXk3MDBAcGxvbmN5LmNvbSJ9.IbyJMDoWMVKA7Pgi8Jd16TyOACb6qm3BVPZLBUXifuRXRukw8pIC9E5RhTHlnD-ZrtO_oxKK12KLPAsa6NX44meyfAr82Atllb8kDmr8LRgDPNG9fQSD5DWYWFjbrzPj0TS9g86zDDnRFOXo60PdbJEH89mxborMEIvRDrc-e_ikB0xw4ctnM14I6AzyLnw7Z7sFysO2n-8UUmtonxmp6KblhpWz4hffjoGWAPMoJeblt05kzLmvTt4cwUM7M2ZcqBpzslkBiUGebpnX4c3niOjh6fTUd1-fplmDzhPbij5lzQ1b_O7qtFWDVa1sBNkKpOUk8MSlyhydVGU8Ng-L1w",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "user2MobileNumber",
+			"value": "774222581",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "customerId",
+			"value": "65e5aeac-c53f-4630-ae90-4041df86acb4",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "reactionId",
+			"value": "8de2d580-fd7c-11ef-8080-80003129d917",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "articleId",
+			"value": "677e24d2bfce0d71fdb3d5da",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "advertiseId",
+			"value": "677e24d5bfce0d71fdb3d5db",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "imageURL",
+			"value": "https://fastly.picsum.photos/id/143/200/300.jpg?hmac=LXGdX9PiyshH-j3_aFp9tazDDPkI0CDtwP-Q4EXBSoA",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "likeId",
+			"value": "770edf4e-3902-49b2-85f7-923b58af42d7",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumber",
+			"value": "780883432",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "fullName",
+			"value": "Joe Anderson",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeSA",
+			"value": "+27",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "exploreProfile",
+			"value": "explore",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "AppToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDIyODA1ODgsImlhdCI6MTc0MjI3OTY4OCwianRpIjoiNjBkMTVkYWUtZTAyMS00ODc5LTg5MDQtNTM5NWMxYjJlNTIyIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjQ1NzExODE1LWMwZWYtNGI1NC1iYTE2LWU2NGNjZmMxOWNmOCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiYzdhM2FkODktNjM2Ni00OTAyLTg5ODgtYTNmNjkyNTZjNGUyIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsImRlZmF1bHQtcm9sZXMtc2FzYWkiLCJzYXNhaS1wYXktZ3Vlc3QiXX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIG1pZDEgcHJvZmlsZSIsInNpZCI6ImM3YTNhZDg5LTYzNjYtNDkwMi04OTg4LWEzZjY5MjU2YzRlMiIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJuYW1lIjoiU2FzYWlQYXlHdWVzdFVzZXIiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjQ1NDM1MzItM2RlZS00M2JjLWI0MmUtZDZiNTAzZjdmYmRiIiwiZ2l2ZW5fbmFtZSI6IlNhc2FpUGF5R3Vlc3RVc2VyIiwiZW1haWwiOiJpeGp0d3dhYXhzQGR1bW15LmNvbSJ9.GN7eEFIeNLyMcUpQEzOPtuV6-VoSKGu_YRimkoRrJrIGW0jywCbhhBuNvLD4MCymGF6u0dZV9T_ZUSULJ0o45bkBvEA90mDj14b8EzGVn-xn2eUxUAWnqTXTnysTsxjok4IvJqcUmtxsabX43plp5aviwPmJRse5RXeys3h-WSFU3vVMlemmCz_PC-wCgbshSj0bchuoln-Xz-rLpLov76vh5gbBf0Drc5ei_jSvThaRY72IMkNPeXdYZGLmst0piCFdkGE4T8TO93N7emX6IZfcgI6QQaMNekWoQwcxVW2czVbHa3_rde3SAJnduJeEv-Gt6XdXSDVAfFPs1L7mfQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "exploreprofile",
+			"value": "explore",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "firstName",
+			"value": "Lee",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "lastName",
+			"value": "Schneider",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "occupation",
+			"value": "test",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "gender",
+			"value": "male",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "dateOfBirth",
+			"value": "1990-06-13",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "postalUK",
+			"value": "G4ebmkVA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "middleName",
+			"value": "Test",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "lastname",
+			"value": "Lang",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "email",
+			"value": "fesijeg270@payposs.com",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "streetAddress",
+			"value": "Richard Hove Street",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "suburb",
+			"value": "A5 Road",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "city",
+			"value": "Harare",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "merchantToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDIyODA0NjUsImlhdCI6MTc0MjI3OTU2NSwianRpIjoiNDFmYzJlMjEtZWQ5Ni00Y2Y2LWFmZjgtYWE1ZTcyNTkwMDRlIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJzYXNhaS1kZXZlbG9wZXItZGFzaGJvYXJkLWNsaWVudCJdLCJzdWIiOiIwZTdhMzczNi04Y2ZlLTRmZWUtYmRmYy1iMjc1MmYyZDAyOGIiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJzYXNhaS1tZXJjaGFudC1kYXNoYm9hcmQtY2xpZW50Iiwic2Vzc2lvbl9zdGF0ZSI6ImQxYTE5NWMwLTFkYzItNDhlZS1iZTA1LTlmZTVkODk4YmJkYSIsImFjciI6IjEiLCJhbGxvd2VkLW9yaWdpbnMiOlsiaHR0cHM6Ly9kZXYuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3NhbmRib3guc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3N0YWdpbmcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwOi8vbG9jYWxob3N0OjMwMDAiXSwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbIm1lcmNoYW50LW93bmVyIl19LCJzY29wZSI6Im9wZW5pZCBlbWFpbCBwcm9maWxlIiwic2lkIjoiZDFhMTk1YzAtMWRjMi00OGVlLWJlMDUtOWZlNWQ4OThiYmRhIiwiYWNjb3VudElkIjoiYjFmY2U5MjEtNmMxOS00MmU2LThiMWQtNzVjNGIyZDE5MGNlIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJBbmt1ciBNIiwidGVuYW50SWQiOiJzYXNhaSIsIm1pZCI6IjUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyIsInByZWZlcnJlZF91c2VybmFtZSI6ImFua3VyLm1pdHRhbEBrZWxsdG9uLmNvbSIsImdpdmVuX25hbWUiOiJBbmt1ciIsImZhbWlseV9uYW1lIjoiTSIsImVtYWlsIjoiYW5rdXIubWl0dGFsQGtlbGx0b24uY29tIn0.d_wn8OyKeQ3zS8F6mk75YAqO3NkuYEj1_6-YhwRCmHRKhMe73UR_4NxCouZjs46uZmJFJlQyS4x397F2qEALoabIqL1II1dwZM5BGWqaXnVobKX9V9jm9PuAvDVx6nU2BtP7DvP4ccVXMSz7NqFYSR1YtarhhRpNMrg20JlTqDB5xSnTWJDJobi1wrNo6CfNgZcKSX0KqkRxkEmtTlfFnshjuLGPnFhZO1qcFN6hUk_0IJuYwhYQKM_xHYcsO28UUptgdi7k3Vx0WlxTb2vfRLt4DYatH3kWm8Ii0jTO-XMn2fqXOse8d26TlUFhONYdTUJneT37IWuPTTGRTBcFDQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "IddocType",
+			"value": "passport",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "IddocNumber",
+			"value": "63719Gsj",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "IddocExp",
+			"value": "2037-02-27",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "doc_Id",
+			"value": "https://fastly.picsum.photos/id/143/200/300.jpg?hmac=LXGdX9PiyshH-j3_aFp9tazDDPkI0CDtwP-Q4EXBSoA",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "doc_Photo",
+			"value": "https://fastly.picsum.photos/id/143/200/300.jpg?hmac=LXGdX9PiyshH-j3_aFp9tazDDPkI0CDtwP-Q4EXBSoA",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "iddocNumber",
+			"value": "63olJgD8",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "merchantUsername",
+			"value": "ankur.mittal@kellton.com",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantPassword",
+			"value": "Ankur@123",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "tenantId",
+			"value": "sasai",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantClientId",
+			"value": "sasai-merchant-dashboard-client",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "requestId",
+			"value": "67d9138926e0662bc3c47c01",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumber1",
+			"value": "789000789",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "userToken1",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDA3NDU5OTEsImlhdCI6MTc0MDc0NTA5MSwianRpIjoiYjkxMDBjMzItOTdmZS00ZTNkLTgxOTMtZTczNzQ5N2EyOTQ2IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjcxYTkzN2ZmLTc3ZTktNGZkOC05ODgzLWJlOWU3NDBlOGI3MCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiNTIwZThkOTktZWJhYi00MzM0LTgwZjUtNGEzYjkyNjNkNTZmIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsInNhc2FpLXBheS11c2VyIiwic2FzYWktZXhwbG9yZS1jb24tdXNlciIsImRlZmF1bHQtcm9sZXMtc2FzYWkiXX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIDUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyBtaWQxIHByb2ZpbGUiLCJzaWQiOiI1MjBlOGQ5OS1lYmFiLTQzMzQtODBmNS00YTNiOTI2M2Q1NmYiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiY291bnRyeUNvZGUiOiJaVyIsIm5hbWUiOiJKZXNzaWNhIEpvaG5zb24gSmVzc2ljYSBKb2huc29uIiwiY3VzdG9tZXJJZCI6IjBkYzUzMTE3LTA2MjctNDhlMC1hODk3LTNiMjUxOTI5NjNkMSIsInRlbmFudElkIjoic2FzYWkiLCJtaWQiOiI1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiIwZGM1MzExNy0wNjI3LTQ4ZTAtYTg5Ny0zYjI1MTkyOTYzZDEiLCJnaXZlbl9uYW1lIjoiSmVzc2ljYSBKb2huc29uIiwiZmFtaWx5X25hbWUiOiJKZXNzaWNhIEpvaG5zb24ifQ.jX7wwDrWpPPNbXbywsbnkqir6lgnc84-OAIDRe76Farzk62V7Jx4uwNcZAb_UFpaJFLVV0NBQC74LEefDzrUcRwK8nA2rvEXKZGrwTliQBFy4JZVhcvxalKQiyAwtIF_1pA1BtebSsn6qx8bnNRP7fZicgOfoJOxNNIZZ_W7FuMH1rs-39_kHkeoqZmyTOmbXSQZf3AxuHGfZXaQwclbSES6qmvDO40XteEXte4HXEeyuYh6hEEZcevNVozCO0GbgukAZtX9ZKVqMLZ8oUyJkO8G48H5PgkSdiD5VVYyakwvmt9-Vb42vM4xvx3OsCWisib2HxER0iysz2NwU0upQA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "storyId2",
+			"value": "67d9131e2cba064338dd278b",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "postId2",
+			"value": "67d912fd2cba064338dd2779",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "activityId2",
+			"value": "7762fc80-03c2-11f0-8080-80014953bfb9",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "user3CustomerId",
+			"value": "8de713cb-3975-4d29-82f5-74b8b4c6e1ea",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "lastReadPostId",
+			"value": "0f9cee00-fb46-11ef-8080-80003dfab4ed",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "reactionId2",
+			"value": "7762fc80-03c2-11f0-8080-80014953bfb9",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ChannerlUrl",
+			"value": "sendbird_group_channel_532196755_4c0dc0821c9630e0b2fb6adcd79c18c28d6a147d",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "Donate_Number",
+			"value": "+263780000001",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "SimNumber",
+			"value": "d62202d0-f2aa-11ef-889a-99e92f4c753f",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "deviceInfo",
+			"value": "d62202d0-f2aa-11ef-889a-99e92f4c753f",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "IpAddress",
+			"value": "100.100.1.254",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "device_model",
+			"value": "2312DRA50I",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "UnIdentified",
+			"value": "unidentified",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "Device_OS_Version",
+			"value": "Redmi/garnet_in/garnet:14/UKQ1.231003.002/V816.0.14.0.UNRINXM:user/release-keys",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "OSversion",
+			"value": "14",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "AppVersion",
+			"value": "1.1.0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "package",
+			"value": "com.sasai.sasaipay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "deviceRegistrationId",
+			"value": "88c862c2-5369-456e-a1b9-b7e4097f8dcc",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "PaymentOptions",
+			"value": "ZWAllPaymentOptions",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "instrumentId",
+			"value": "9263cb22-0840-4648-a9cc-8cc375ce2759",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberSA",
+			"value": "781303642",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAuserReferenceId",
+			"value": "fdc788cf-0c38-406c-8ba3-6799a7e6fed4",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAuserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDIyODA0NzcsImlhdCI6MTc0MjI3OTU3NywianRpIjoiZTNjN2Q5MmQtZjZmYi00ZDc3LTg2ODctOTM1NDY1YTk0NGQzIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjNiYzBlZDVmLTBiZDEtNDgxYy1iN2M1LTgzMDJkODFkOGRmYyIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiNTIyNjlmOWUtY2RlZS00OWM5LWFmNzItYzE1MDJlNTk0YmY3IiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsic2FzYWktcmVtaXQtb3BlcmF0aW9ucyIsIm9mZmxpbmVfYWNjZXNzIiwidW1hX2F1dGhvcml6YXRpb24iLCJzYXNhaS1wYXktdXNlciIsInNhc2FpLWV4cGxvcmUtY29uLXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwic2lkIjoiNTIyNjlmOWUtY2RlZS00OWM5LWFmNzItYzE1MDJlNTk0YmY3IiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiWkEiLCJuYW1lIjoiQWJyYWhhbSBBbmRyZXcgQWJyYWhhbSBBbmRyZXciLCJjdXN0b21lcklkIjoiMDRjYzUwZDQtYWIwOS00YjFjLTg4NzQtOWExMWIyYTZmOGJkIiwidGVuYW50SWQiOiJzYXNhaSIsIm1pZCI6IjUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyIsInByZWZlcnJlZF91c2VybmFtZSI6IjA0Y2M1MGQ0LWFiMDktNGIxYy04ODc0LTlhMTFiMmE2ZjhiZCIsImdpdmVuX25hbWUiOiJBYnJhaGFtIEFuZHJldyIsImZhbWlseV9uYW1lIjoiQWJyYWhhbSBBbmRyZXcifQ.B38LkpWLceHMi_82yTdo-WYIGTAteMZvzfnIhE9uxNQSJBQac9Y-U9LkwoLjxO1GR-CVznPS-k1Xn4QZusB07BAmm3F7LcHBiABeRwMOjy9HnYFVVZYN9NFeDmbzFBm6G0wH_AVOCuHAf689CQo3B9kt5J9WFCTj5tX4nwxTxofWDOgisZJXHJ3kOxXhxeKev0jEdByRNrQUks2Xvr0qW3ftgcsY46tNtM10io6Kd8JvvKhUyk6g6x0EaXkOVDFirKAbCLLjgznK3wKYkSVsOwvJU1D7rYAGCkriPa-e0ir_oBwUD3vVwNX2fjBQLhDKHRtj4bpxutjjA9FhjwLggg",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "customerIdSAuser",
+			"value": "04cc50d4-ab09-4b1c-8874-9a11b2a6f8bd",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "remittanceProfile",
+			"value": "remittance",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "postalSA",
+			"value": "1213",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "SAcity",
+			"value": "CapeTown",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "provinceSA",
+			"value": "eastern-cape",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idDocTypeSA",
+			"value": "foreign-id",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idDocNumberSA",
+			"value": "6UDsahhv",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idFutureDateSA",
+			"value": "2048-09-09",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "SAiddocNumber",
+			"value": "6NOvqica",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAmobileNumber",
+			"value": "781303642",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAsuburb",
+			"value": "Durban",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "emailId",
+			"value": "3efz1t52j8@gmail.com",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAcustomerId",
+			"value": "db179d51-b131-4d4e-b44f-86626ec2c157",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SArequestId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryInstrumentId",
+			"value": "af85b9bd-f8de-4e76-8caa-b2ab4236882a",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryInstrumentToken",
+			"value": "c085fc59-7881-4c78-b53f-6fefe4502106",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryCustomerId",
+			"value": "08c765a7-43b5-4b39-851f-d01fb28439f5",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryName",
+			"value": "Kaushal Kumar",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "deviceRegistrationToken",
+			"value": "zvj8wl80zi9K8Ymh+Zsx3cOl5FDqSKAQj6FM2+8AyatTBAjFwxA8XFworMOVuu+l",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Payer_instrumentId",
+			"value": "9263cb22-0840-4648-a9cc-8cc375ce2759",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Payer_instrumentToken",
+			"value": "848f4899-c6b3-4861-b7de-44d49524fbb2",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Payer_type",
+			"value": "wallet",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Payer_nickName",
+			"value": "David Guetta",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Payer_deviceId",
+			"value": "d62202d0-f2aa-11ef-889a-99e92f4c753f",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ZW_Currency",
+			"value": "ZWG",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "Payer_Pin",
+			"value": "nV4MyaZ1BB5eXgiFjS8wTqq7M5ColpG8j3+hodjUvA8zOdmQOrOw6hdYklUK3iVgGgLab54DLFsM9bIOw176d184BrZLhAWgbIlUZ/SEO//4P+bOeD+GZyT/Q9PGsqzobUuOfY7pnZj1tX4VWH0bEqTAALOVptoFDkfrEn0R0stveBI9YflImXKNRz4tOiCaLpAJeCjdaaCEUrti34h1uNtmCagrX7V7PqaG6yeTJbx7v3zGnfH1Du1BBdDFXOFXex7RBwu/teAsH1y/aZIuZmyfNcnjy1vgRts8rAN6VMERKWwaYUV0BeL3fwbQWl0CHcX0QehGCdugylTjB8U0eQ==",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payment-links",
+			"value": "payment-links",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "channel",
+			"value": "sasai-super-app",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "orderId",
+			"value": "174227-9498-879218",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SApostId",
+			"value": "67d914092cba064338dd2797",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAarticleId",
+			"value": "67d9140b2cba064338dd2798",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeUK",
+			"value": "+44",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberUK",
+			"value": "7883342922",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKuserReferenceId",
+			"value": "1c94cd5c-cc33-4bd9-aa94-96dc414f7d99",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKuserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDIyODA1ODgsImlhdCI6MTc0MjI3OTY4OCwianRpIjoiMWQ4NTgyZGEtNWIzOS00YjJjLWI0MTEtOTI5OTJjZmJjNGVjIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjdhNTJkY2NlLWUyY2QtNDU0OS05ZjA3LTEzYzQ2YTg4OWYzNSIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiY2YzMWQ3NjUtMjNlMi00ZmQ0LWI2NTAtOWY4NjZhNTc1ZTA3IiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsic2FzYWktcmVtaXQtb3BlcmF0aW9ucyIsIm9mZmxpbmVfYWNjZXNzIiwidW1hX2F1dGhvcml6YXRpb24iLCJzYXNhaS1wYXktdXNlciIsInNhc2FpLWV4cGxvcmUtY29uLXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwic2lkIjoiY2YzMWQ3NjUtMjNlMi00ZmQ0LWI2NTAtOWY4NjZhNTc1ZTA3IiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiR0IiLCJuYW1lIjoiSm9lIEFuZGVyc29uIEpvZSBBbmRlcnNvbiIsImN1c3RvbWVySWQiOiJhNTRhOWM0OS01ZmZmLTQ5NDgtYTZjMS0wYmJlNjU2NTkxOTIiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiYTU0YTljNDktNWZmZi00OTQ4LWE2YzEtMGJiZTY1NjU5MTkyIiwiZ2l2ZW5fbmFtZSI6IkpvZSBBbmRlcnNvbiIsImZhbWlseV9uYW1lIjoiSm9lIEFuZGVyc29uIn0.Gzro9ccMwRajWf9lp9Yye_PJF_zLg0wMQ1pR6U9ujt4uZUIblMgDXb7EWgG_f03styavE77dCRZksCQr1mMfIr-WndTcACWY3VNEUcWeF99otwJpouFEGy7UvP8Lfq1czSk05RJZwIDG4r87w1dNp1GymDN8RPyfVmGiiDiylTd7kPiWWRvKDGjn88nI2G4QmdE-TEPjmEJwSmdWYH2Gk2FkryiuXHExnfRdieUB0RtS760Wf7b_IR4_e0D2TftpZ9Rc9iyd9J25qmaJlQ2Q1SoRQWj6Ex-g_Cy-UY-zyxUy8BehoFS4ja6S9Fk61q9APgGRvpZwXQMv5cRbADSr3A",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "customerIdUKuser",
+			"value": "a54a9c49-5fff-4948-a6c1-0bbe65659192",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "clientId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "MT-BFF",
+			"value": "remittance",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "UKEmail",
+			"value": "3efz1t52j8@gmail.com",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKuserAddress",
+			"value": "Anderson Stream",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKuserSuburb",
+			"value": "5893 Koelpin Grove",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKuserCity",
+			"value": "Port Kariannehaven",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "fcmToken",
+			"value": "eFHuC-9kSX2T2ptw5yMuAY:APA91bELcvO9KWajWEpz6rHRy8wvstnOVrwmXKyWqFpOm6os8fc9Vn6YBl_FNTch2ztFIKElt6wY1e2h1D6gRIHZkg7rl8Zvas2fxIwtMzrVgDgLwjM5M-0",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idDocTypeUK",
+			"value": "passport",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idDocNumberUK",
+			"value": "Fhjf8N2",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idFutureDate",
+			"value": "2045-04-20",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payer_PIN2",
+			"value": "eqr+DbRGav8/1qgcyZjute9LN5K9/oQ5IRoPnexO5TqipvGzdOdd10eqqhFzkoWbTPg4myaOOr+S2CJSJBXblvv3uOKt9UJSqyenuJ2wVJqeGQQjjn33sUYtolpmm5WT7u/lsCgI/VR2Qts5QABgkrLkod0APplfmZWzE3TI5RZEzQakhB/z4SuwLVBHYBP8I0CRh8B15Zs3U8i/IDLC6xuHcuXkNxNcLkWesNda0YBdCHRiupftR4xzdLAg7WDB7RqIaQIK2h96gK4CqbiGguOfXHLZ/EVv7XJc9nCASdq8jEcXBSLi2rE1nn9/gQ+sPVVG0mQXhUU4Wpps2Sos5A==",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "UKcalculationId",
+			"value": "cd7f2d3c-3d38-4034-ac4b-837661725ca8",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKcalculateId",
+			"value": "51858615e6c47fbf4acb9c1e6e6f9ee8b57f8bad",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKbeneficiaryId",
+			"value": "R882DGYS",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKPaymentOptions",
+			"value": "GBPersonPaymentOptions",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "transactionId",
+			"value": "EFWKJ9RQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKtransactionId",
+			"value": "2PQ3DWXS",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAcalculationId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAcalculateId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAbeneficiaryId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ZAPaymentOptions",
+			"value": "ZAPersonPaymentOptions",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "SAtransactionId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ZWuserToken",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ZWuserToken2",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "notificationId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "instrumentToken",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "BenificinaryinstrumentToken",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "simulated_mobileNumber",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "simulated_ZWuserToken",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "Testing",
+			"value": "64543532-3dee-43bc-b42e-d6b503f7fbdb",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "accessToken",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "accessToken2",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "encryptedUserPin",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-01-19T06:51:50.991Z",
+	"_postman_exported_using": "Postman/11.80.1"
+}

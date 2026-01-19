@@ -1,0 +1,1030 @@
+{
+	"id": "440217b4-838e-483c-81e1-698ed28780fc",
+	"name": "zim-local-payments-ecocash-env.sandbox",
+	"values": [
+		{
+			"key": "bff-url",
+			"value": "https://sandbox.sasaipaymentgateway.com/bff",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-username",
+			"value": "64543532-3dee-43bc-b42e-d6b503f7fbdb",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "tenantId",
+			"value": "sasai",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "clientId",
+			"value": "sasai-pay-client",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeZW",
+			"value": "+263",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "otp",
+			"value": "123456",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "signupLoginPurpose",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileOTPviaSMS",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileOTPviaWhatsapp",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "resetPinPurpose",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "verify-pin",
+			"value": "2580",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "MT-BFF",
+			"value": "remittance",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-password",
+			"value": "iW8I*0bZ",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "otpMode",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerMobileNumber",
+			"value": "771222221",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "forgetPinPurpose",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "verify-newpin",
+			"value": "3698",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryMobileNumber",
+			"value": "789124669",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerDeviceId",
+			"value": "71ff20d0-83ff-11f0-969e-4b09cf763135",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryDeviceId",
+			"value": "946e5cb0-0ba7-11f0-ae5e-9126e36a4551",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "sandbox-url",
+			"value": "https://sandbox.sasaipaymentgateway.com",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "registeredMobileNumber",
+			"value": "789000789",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "AppToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NTc2NzQxNTksImlhdCI6MTc1NzY3MzI1OSwianRpIjoiNDFhMTVkYWQtZTUzOS00MzYyLWE3MTAtOTBmZTkzMGM0M2JjIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjQ1NzExODE1LWMwZWYtNGI1NC1iYTE2LWU2NGNjZmMxOWNmOCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzaWQiOiIzNGJkYTI4Ny1lNzNlLTQ4MjctODBlZC1jNzM1MGNjMWM2ODUiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHBzOi8vZGV2LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cHM6Ly9zYW5kYm94LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cHM6Ly9zdGFnaW5nLnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cDovL2xvY2FsaG9zdDozMDAwIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwiZGVmYXVsdC1yb2xlcy1zYXNhaSIsInNhc2FpLXBheS1ndWVzdCJdfSwic2NvcGUiOiJvcGVuaWQgZW1haWwgbWlkMSBwcm9maWxlIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJTYXNhaVBheUd1ZXN0VXNlciIsInRlbmFudElkIjoic2FzYWkiLCJtaWQiOiI1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiI2NDU0MzUzMi0zZGVlLTQzYmMtYjQyZS1kNmI1MDNmN2ZiZGIiLCJnaXZlbl9uYW1lIjoiU2FzYWlQYXlHdWVzdFVzZXIiLCJlbWFpbCI6Iml4anR3d2FheHNAZHVtbXkuY29tIn0.Ny02xdxXtFqOOZZDBmdUg42jhHvyze035TYwq0J4znFIRaMborG928LmelMCJBK47emvQ1L5wzlf_2SgVXWt39tM7DFHnHywhhQn_U3MDIJypmB1QqoEun6-Qwq5x5Rvse7YzPQEE7y2O4LRwIG8LiCB5MY7kANap46ZMpkRVKopgjny9V1sySvTy-3AJ6D-e5kVcXQBbdDN0TDMHPm8GRo5SbvcPfaCulIQwgaOwqo0ahW-gtBS4rmK7zlohGv9qSht5Sr8RNZlMa2jOkOYqR5CguZ1xTGJXWGDYnE1v5FBhdCqpzyi07xfg53yL3R2mdgwZIJ0ySdChOX6p8NjrQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumber",
+			"value": "738899472",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "userReferenceId",
+			"value": "f4da5e0b-293b-4380-98c7-9e12eab1cd11",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "otpReferenceId",
+			"value": "299ead4f-a892-47f8-a195-83f12deb81d3",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "fullName",
+			"value": "Michael Davis",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "userToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NjU3Nzk4MjYsImlhdCI6MTc2NTc3ODkyNiwianRpIjoiMzNkODJiOTItY2VlMy00NDYzLThmNDgtYmViYjUzYTI1OTI3IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6ImI4NGRmYTdlLWNhY2ItNDI4MS1iOGJmLTc5YTMwMTBjMzVjYSIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzaWQiOiI2YTUyOGM5NS00YTc0LTRkODAtODg3Yi00YTljOGI3YzhmMDIiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHBzOi8vZGV2LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cHM6Ly9zYW5kYm94LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cHM6Ly9zdGFnaW5nLnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cDovL2xvY2FsaG9zdDozMDAwIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwic2FzYWktZXhwbG9yZS1jb25wbHVzLXVzZXIiLCJzYXNhaS1wYXktdXNlciIsInNhc2FpLWV4cGxvcmUtY29uLXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBvZmZsaW5lX2FjY2VzcyBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiWlciLCJuYW1lIjoiVGVzdCBFY29jYXNoIFVzZXIgIFRlc3QgRWNvY2FzaCBVc2VyICIsImN1c3RvbWVySWQiOiJlZjFlYmY1Ny04ZTliLTRjNmMtYmU4OS1kZTcyZGZkNzM3NmMiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiZWYxZWJmNTctOGU5Yi00YzZjLWJlODktZGU3MmRmZDczNzZjIiwiZ2l2ZW5fbmFtZSI6IlRlc3QgRWNvY2FzaCBVc2VyICIsImZhbWlseV9uYW1lIjoiVGVzdCBFY29jYXNoIFVzZXIgIn0.SIv5Ezenajey38cYvCCZ_Vsk8JWxO5J4wuTi_MCnPusLfoQadtcvmFlcLxhvYhjLATdSZkCe_Zbp7kyY2rxrWqpMN8XNeqakv_bjdLZgSqQtLDs3rSDcOfImFEM7ZLTPBNQkm2SN1gtFk-fCkk5xp5gNLoQEL6D49-rAIA0lU8kX2ryebT6lK4LaIv6T0mi0xJvWCbfePfGV0rvuLDO6C1S5wEjmXYgmRTtzN4XQZcdUUQCUOB9b_ibcWX1sNc5r_v9nG-wG88zMv_sqI-1bX5M2-ChGo_OCtbtNjNjxvRyqi4MOSuLDiH1B-y7ZPgaOICCMobGBoMgLyJCiNpW6Zg",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "forgetPinReferenceId",
+			"value": "4a60cd30-263b-4f3b-bd7b-40263847d3cf",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "emailId",
+			"value": "dn5alsw25t@example.com",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "deviceRegistrationId",
+			"value": "11087cfa-ea60-4069-b2e7-049374773b30",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "deviceRegistrationToken",
+			"value": "Fwp0JyEh8buuCgNpHwWCCoOftY7f8cOMUjZ6fCjbegC2UA+DsZrlZ3lZ0DAGBNl6",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "smsServiceNumber",
+			"value": "989898989",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryInstrumentToken",
+			"value": "3ba61c10-d578-4899-8221-7de386aab51c",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "refreshToken",
+			"value": "eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIyODhiYmJhOS02MzI5LTRiNGItYTdjNi1lM2FhYTZmYzQ0MWIifQ.eyJpYXQiOjE3NTc2NzM0MTQsImp0aSI6ImUxZmZiYWJhLTEzYjgtNDgwNC04NGRjLTAxYjRjNjg4NTFmNiIsImlzcyI6Imh0dHBzOi8vc2FuZGJveC1hdXRobmV3LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tL3JlYWxtcy9zYXNhaSIsImF1ZCI6Imh0dHBzOi8vc2FuZGJveC1hdXRobmV3LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tL3JlYWxtcy9zYXNhaSIsInN1YiI6ImYwNjJlZmZmLWVhNmUtNDI5Ni1iOWE4LTcxMDQyM2M0NmZmOCIsInR5cCI6Ik9mZmxpbmUiLCJhenAiOiJzYXNhaS1wYXktY2xpZW50Iiwic2lkIjoiM2FkMGZmZjYtZmE0NS00NTcyLTg4OGQtMzcyNmQ0ZjgzMjkzIiwic2NvcGUiOiJvcGVuaWQgd2ViLW9yaWdpbnMgcm9sZXMgYmFzaWMgb2ZmbGluZV9hY2Nlc3Mgc2VydmljZV9hY2NvdW50IGVtYWlsIGFjciA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIn0.MnWOUSiI-lM8fT1b0jKW5K1GWgs7UbCZTNsWkQykovrF7AvCe0dH68L5yjl0yjQb5_HVZ4xt-aEDq-ZygQoQzQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "orderId",
+			"value": "176855-6769-516232",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryCustomerId",
+			"value": "2f3a5e5a-9387-4669-8674-58df6c28b5ac",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "payerCustomerId",
+			"value": "ef1ebf57-8e9b-4c6c-be89-de72dfd7376c",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryInstrumentId",
+			"value": "c3722703-eefa-4e28-8b7f-40141575cfbf",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "payerInstrumentId",
+			"value": "f8a44870-fdd9-4190-8f72-f54b3d3f8b6e",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerInstrumentToken",
+			"value": "88981907-9e30-4f38-b432-4f9328664cc4",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "pin",
+			"value": "Z9jXnPVARjr+J5ZHBlMIw93wMCzEmuXv6jpbl7dXQ7PcHcEiiywjyrO3DqSLGT/g1XyKTj7AzYOdgRfSoGbAOBeBefi5dhK+KIvEu+2e+pxHbj4vcKdJEZEwuv0XlnT7XWCioCAkZdqn+edZZIyAYxa4yux7fnt+Ek2HRNT1ic0Rh46buOoXngjxlu3VIFRh1KvVB7DcnjdtOH9u9qMEDgIFLNKiB3YOHwzYNlu+YbcrToH01xGJEUZ5dWy+Hc9pTOB8dQ+lvGsHZ+u4dzkCf09avVWlP9ljnEgefNPDVtoe51Z1abFVm2Bptdw8vW2DsuqP5HpH8rROu6vr7W9mjg==",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "publicKeyAlias",
+			"value": "payment-links",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "ecocash",
+			"value": "ecocash",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "wallet",
+			"value": "wallet",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "bank",
+			"value": "bank",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryName",
+			"value": "Ropafadzo Nyagwaya",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryAccountNumber",
+			"value": "XXXXX2581",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyZW",
+			"value": "ZWG",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyUS",
+			"value": "USD",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "countryZW",
+			"value": "ZW",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "categoryId",
+			"value": "SZWC10010",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "operatorId",
+			"value": "SZWOB10863",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Q1",
+			"value": "2014270538",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "instrumentId",
+			"value": "4e9ae95b-b4f1-498b-909a-21d7745ef9a7",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "instrumentToken",
+			"value": "bab78eb2-bc44-4060-ae3c-9647dbdb1155",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryProvider",
+			"value": "ecobank-limited",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "customerId",
+			"value": "2f3a5e5a-9387-4669-8674-58df6c28b5ac",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mid",
+			"value": "52869750-4e6f-4bb9-9d45-cc401f0da123",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "integratorTxnId",
+			"value": "a5305404-478f-4fbf-a7da-09eda26ea162",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "operatorBillFetchReference",
+			"value": "null",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "planId",
+			"value": "daabac52-be54-450e-a4c6-1daa3efe1117",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "amount",
+			"value": "2",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryProviderName",
+			"value": "ECOBANK LIMITED",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "receivingAmount",
+			"value": "253.6861",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "accountNumber",
+			"value": "263789000789",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerAccountNumber",
+			"value": "XXXXX4077",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "payerProvider",
+			"value": "ecobank-limited",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "reminderId",
+			"value": "68c3c13f4fb4771a68fb4371",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "startEpochTime",
+			"value": "1738423800",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "endEpochTime",
+			"value": "1740756600",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "epochDate2DaysAhead",
+			"value": "1757832179",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "epochTime",
+			"value": "1735659000",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "accessToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3Mzg3NTYxODcsImlhdCI6MTczODc1NTUyNiwianRpIjoiN2Y5OTJhOTUtY2E4ZC00Y2RhLTk3NGEtYzkwNDAzOGU5MmQ5IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjQ1NzExODE1LWMwZWYtNGI1NC1iYTE2LWU2NGNjZmMxOWNmOCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiZjA2NjUzOWMtOTE0Zi00MzM4LWE0YzAtNWQ2YmQzNTQ4NDIyIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsImRlZmF1bHQtcm9sZXMtc2FzYWkiLCJzYXNhaS1wYXktZ3Vlc3QiXX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIG1pZDEgcHJvZmlsZSIsInNpZCI6ImYwNjY1MzljLTkxNGYtNDMzOC1hNGMwLTVkNmJkMzU0ODQyMiIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJuYW1lIjoiU2FzYWlQYXlHdWVzdFVzZXIiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjQ1NDM1MzItM2RlZS00M2JjLWI0MmUtZDZiNTAzZjdmYmRiIiwiZ2l2ZW5fbmFtZSI6IlNhc2FpUGF5R3Vlc3RVc2VyIiwiZW1haWwiOiJpeGp0d3dhYXhzQGR1bW15LmNvbSJ9.YXdMYCUrafgkFe6_Hmcd-09rfdZ00KcNOsxViD0N1fAgqaJYOgaXTa2t69Cgz7mT2_vVUg4i3Q03nAFRoP8ZdYkbx86N18eQsCtsafcn0-nzCt2jz_3Qru7H3sXJstMRmjcBe2O45Oj8PaE-5nlpYTbowBaBx9xw5qZtNaodrEIDE4DKoTtT-nTh1A1w7PvHcfWsgqyzYBzeogv4CaVhWqJhs6l_jOQpV8RUn_CNMo5hpu6rd1QKuKntOYAQTHToiQI4twp_mUa1looQ6zybUIw8mz9JjGlXeiUC2ljr0xVDfqcz2mkc_BNtMzIFUk0tbQ7QHWdn9lIrVTeUPCPVQA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "requestPayId",
+			"value": "3d2cccd8-be96-4ecc-abd0-68aac331e1bb",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "dueAmount",
+			"value": "10.21",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "dueAmountDSTV",
+			"value": "113.9",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "amountAirtimePlan",
+			"value": "300.00",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "amountRequested",
+			"value": "52",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "groupChannelUrl",
+			"value": "sendbird_group_channel_13492_de22cee7fb58d444fa17c0df73e1bceee4934dcd",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "individual_amount",
+			"value": "9",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "splitBillId",
+			"value": "4d9c9e02-534d-466e-9c00-a605c69422ad",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryUserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NTc2Nzc0NjIsImlhdCI6MTc1NzY3NjU2MiwianRpIjoiYWU1ODNiMjEtZTM2Ni00ZGJjLTgyM2UtODIwOTMxN2M0OWMwIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6ImI4NGRmYTdlLWNhY2ItNDI4MS1iOGJmLTc5YTMwMTBjMzVjYSIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzaWQiOiJmNjU1NTVmYS1hM2E4LTQzYjUtYmJkNy0xY2I3MzNlMjI2YjIiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHBzOi8vZGV2LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cHM6Ly9zYW5kYm94LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cHM6Ly9zdGFnaW5nLnNhc2FpcGF5bWVudGdhdGV3YXkuY29tIiwiaHR0cDovL2xvY2FsaG9zdDozMDAwIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwic2FzYWktZXhwbG9yZS1jb25wbHVzLXVzZXIiLCJzYXNhaS1wYXktdXNlciIsInNhc2FpLWV4cGxvcmUtY29uLXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBvZmZsaW5lX2FjY2VzcyBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiWlciLCJuYW1lIjoiVGVzdCBFY29jYXNoIFVzZXIgIFRlc3QgRWNvY2FzaCBVc2VyICIsImN1c3RvbWVySWQiOiJlZjFlYmY1Ny04ZTliLTRjNmMtYmU4OS1kZTcyZGZkNzM3NmMiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiZWYxZWJmNTctOGU5Yi00YzZjLWJlODktZGU3MmRmZDczNzZjIiwiZ2l2ZW5fbmFtZSI6IlRlc3QgRWNvY2FzaCBVc2VyICIsImZhbWlseV9uYW1lIjoiVGVzdCBFY29jYXNoIFVzZXIgIn0.hSfqTvUsMaT5m_LFNx6arIcAPwvleYXw9WFvJzhsTISpCFs6Ruyj0zXA_3kKvwTC4s4EMOHS8Ix0A50M0B_9HlpMIamvMstKDTrnj5tSFpGUtx2oJ-og8G56F8fr3yqqJx_6mwRYdgOh9IWqn-TmrkgECdpfqKaOy-vDvovT034UGdLm6VA-14LEXvfpGMCsCwwtI3vLLi_XTTwSHS-MIxUJIdqEGhX-oOS8hg7f_oPtyBGGtBUd17aKVomoO2LezCOXskpUJzBlQGpiKnHBHKpPk1xEOjRpyH9d_ztDVXqw5XicqTvM9299emQY9KuSu5mP18hJMg2ZnasGZx3bZA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryRefreshToken",
+			"value": "eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIyODhiYmJhOS02MzI5LTRiNGItYTdjNi1lM2FhYTZmYzQ0MWIifQ.eyJpYXQiOjE3NTc2NzM0OTYsImp0aSI6IjNjZWVjYWUzLWU1MzAtNDMzOC04OTkxLTk4MzE3OWY0MGQzNCIsImlzcyI6Imh0dHBzOi8vc2FuZGJveC1hdXRobmV3LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tL3JlYWxtcy9zYXNhaSIsImF1ZCI6Imh0dHBzOi8vc2FuZGJveC1hdXRobmV3LnNhc2FpcGF5bWVudGdhdGV3YXkuY29tL3JlYWxtcy9zYXNhaSIsInN1YiI6ImI4NGRmYTdlLWNhY2ItNDI4MS1iOGJmLTc5YTMwMTBjMzVjYSIsInR5cCI6Ik9mZmxpbmUiLCJhenAiOiJzYXNhaS1wYXktY2xpZW50Iiwic2lkIjoiYWEwZWZkZDYtNzUxMS00ZWY0LTliOTUtM2E1ODBhODdjNDI4Iiwic2NvcGUiOiJvcGVuaWQgd2ViLW9yaWdpbnMgcm9sZXMgYmFzaWMgb2ZmbGluZV9hY2Nlc3Mgc2VydmljZV9hY2NvdW50IGVtYWlsIGFjciA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIn0.s6R4kR-c6_ADWN_r_2Cat_6ULFECHVp1gM6mDLmk72xfU7EpoeKLxqDU-j2mR8ygH7ljtsP2sRksWbEYHBMpqA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "nameQuery",
+			"value": "EcoCash User Five",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryPhone",
+			"value": "+263789124669",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ipAddress",
+			"value": "192.0.0.2",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "phoneModel",
+			"value": "Samsung",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "unidentified",
+			"value": "unidentified",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "nameOfOS",
+			"value": "Android",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "osName",
+			"value": "Android",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "appVersion",
+			"value": "1.4.1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "appPackage",
+			"value": "com.sasai.sasaipay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "appChannelName",
+			"value": "sasai-super-app",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "p2pSubType",
+			"value": "p2p-pay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "chatOrigin",
+			"value": "chatPay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "contactOrigin",
+			"value": "toContact",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "osVersion",
+			"value": "13",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerPhoneNumber",
+			"value": "+263771222221",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "airtimePlanName",
+			"value": "Airtime",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "airtimeDataCategoryType",
+			"value": "airtimeAndData",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "selfAccountNumber",
+			"value": "263771222221",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "bundlePlanName",
+			"value": "Twitter 140MB Weekly ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "bundlePlanAmount",
+			"value": "7.50",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "bundlePlanId",
+			"value": "8e4f81f4-9ec1-4bf9-801a-08f0a65b9912",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryPhoneNumber",
+			"value": "+263789124669",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "airtimeSubType",
+			"value": "airtime",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "billPaymentSubType",
+			"value": "bill-pay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "query1",
+			"value": "43015152119",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "dueAmountLQH",
+			"value": "10.21",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "billerQuery",
+			"value": "eco",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "bankPaySubType",
+			"value": "bank-pay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "unregisteredMobileNumber",
+			"value": "771222221",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "merchantSearchQuery",
+			"value": "001535",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantPaySubType",
+			"value": "merchant-pay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantCodeQuery",
+			"value": "234",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "allPeopleOrigin",
+			"value": "allRecentPeople",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "setReminderOrigin",
+			"value": "setReminder",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "requestPayOrigin",
+			"value": "requestPay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "actionResponseOrigin",
+			"value": "actionResponse",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerNameQuery",
+			"value": "Sreenath",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerName",
+			"value": "Sreenath",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "bankToWalletSubType",
+			"value": "bank-wallet",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "walletToBankSubType",
+			"value": "wallet-bank",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "selfTransferSubType",
+			"value": "self-wallet",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-tenantId",
+			"value": "sasai",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-clientId",
+			"value": "sasai-pay-client",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeUK",
+			"value": "+44",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryUserReferenceId",
+			"value": "31dc5f33-dd43-423e-a90f-39b8801a3071",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "merchantCategoryId",
+			"value": "SZWC10002",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantOperatorId",
+			"value": "SZWOM00001",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "agentOperatorId",
+			"value": "SZWOA00001",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "agentCategoryId",
+			"value": "SZWC10016",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "agentSearchQuery",
+			"value": "028421",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "cashOutSubType",
+			"value": "cash-out-pay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "dateOfBirth",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "updatedName",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "resetPinToken",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ZWuserToken",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "notificationId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "encryptedUserPin",
+			"value": "ZXodNbUKicCm/E01R6xI6NLUxqxP4g+mZAbQik8VYCeJYDGL9n6hYKzCAnuAAWcvs2nSsw0ZTN8wisiCyxYOmxRZBGYNyiH41cTOkNkUdpkP7su0Af/Mhmnp6SWDZxysO3q5Qp+qdroDSVFAepf2xJnR8X/T3INSveKGclVrd/8YkR2i4uyyHmIDnkMsWS7gLZQhpCX3gKGsLY/wT9zyOX0pHgotCUSUEGyJovNXs/P5mlvng6yMl3ZWY+2tgL1zx9pmvQtv7WKxvfKghGtRH2VQlwcviTorZdFUSdOx79xmhqxlSMNMUC5DlMnTEGT5io9MRMLbcTwXbk7T7Xuz2g==",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryBankProviderName",
+			"value": "Ecobank Limited",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerMobileNumberQuery",
+			"value": "789124077",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerProviderCode",
+			"value": "bancabc",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficaryInstrumentToken",
+			"value": "e7c89821-e7fa-4d95-8e01-ece8d9e8ae95",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryProviderCode",
+			"value": "bancabc",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryBankName",
+			"value": "BANCABC",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "sendManyId",
+			"value": "b00c3dc2-0d01-4609-8352-bed74b67e948",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "bankId",
+			"value": "IND0410179",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "partnerCode",
+			"value": "REMITLY",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "diasporaReferenceCode",
+			"value": "R18923313759",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "PlanAmount",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "planName",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "planAmount",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "deviceName",
+			"value": "Postman API Device",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "emailMobileChangePurpose",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "newMobileNumber",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberSA",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "zesaQuery",
+			"value": "43015152119",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "dstvQuery",
+			"value": "7039334014",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "liquidHomeQuery",
+			"value": "206962",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "agentName",
+			"value": "XIP AGENT TEST",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "maishaQ1",
+			"value": "2014270538",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "maishaQ2",
+			"value": "M",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "maishaQ3",
+			"value": "MAISHA HEALTH FUND - USD PURE",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "schoolPaymentSubType",
+			"value": "pay-to-school",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "maishaUSDQ3",
+			"value": "MAISHA HEALTH FUND - USD PURE",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "ecosureQ1",
+			"value": "772222696",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "diasporaSubType",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-01-19T06:52:26.558Z",
+	"_postman_exported_using": "Postman/11.80.1"
+}

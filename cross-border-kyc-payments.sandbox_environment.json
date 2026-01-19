@@ -1,0 +1,1054 @@
+{
+	"id": "7ce4de7e-a783-4ccc-86c7-9fcf45709ef9",
+	"name": "cross-border-kyc-payments-env.sandbox",
+	"values": [
+		{
+			"key": "bff-url",
+			"value": "https://sandbox.sasaipaymentgateway.com/bff",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-username",
+			"value": "64543532-3dee-43bc-b42e-d6b503f7fbdb",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-tenantId",
+			"value": "sasai",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-clientId",
+			"value": "sasai-pay-client",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeUK",
+			"value": "+44",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeSA",
+			"value": "+27",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "otp",
+			"value": "123456",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "signupLoginPurpose",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileOTPviaSMS",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileOTPviaWhatsapp",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "resetPinPurpose",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "verify-pin",
+			"value": "2580",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "MT-BFF",
+			"value": "remittance",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "guest-password",
+			"value": "iW8I*0bZ",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "otpMode",
+			"value": "0",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerMobileNumberUK",
+			"value": "7890000789",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "forgetPinPurpose",
+			"value": "1",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerDeviceId",
+			"value": "9a5df060-b88a-11ef-8d2c-d170454a4aa2",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryDeviceId",
+			"value": "26EA155D-0EFB-4689-80D2-C53C06578F36",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "sandbox-url",
+			"value": "https://sandbox.sasaipaymentgateway.com",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "registeredMobileNumberZW",
+			"value": "789000789",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "Token",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3MzYyNDQ5MjAsImlhdCI6MTczNjI0NDAyMCwianRpIjoiZjc1ZTQwMjEtNzc4ZC00YTI5LWJiYTMtMjhmNWZiMzAyZDI5IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjQ1NzExODE1LWMwZWYtNGI1NC1iYTE2LWU2NGNjZmMxOWNmOCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiMzY2NDZiZjUtNDFmNi00NzdmLWI0MjctYzgwY2I4NjI4Y2ZiIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsImRlZmF1bHQtcm9sZXMtc2FzYWkiLCJzYXNhaS1wYXktZ3Vlc3QiXX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIG1pZDEgcHJvZmlsZSIsInNpZCI6IjM2NjQ2YmY1LTQxZjYtNDc3Zi1iNDI3LWM4MGNiODYyOGNmYiIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJuYW1lIjoiU2FzYWlQYXlHdWVzdFVzZXIiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjQ1NDM1MzItM2RlZS00M2JjLWI0MmUtZDZiNTAzZjdmYmRiIiwiZ2l2ZW5fbmFtZSI6IlNhc2FpUGF5R3Vlc3RVc2VyIiwiZW1haWwiOiJpeGp0d3dhYXhzQGR1bW15LmNvbSJ9.V7EjqODcLpEdSij1NvTahy5nuvNebnNjlUddoXsfL_bOArwOM1VJ5Yrfcmdb2sCVFLEg5wdkA-3MhcTXBuHHWzYz3SncY78NQnmfX9cl9sEh0PbvNt1M7xLZaskBFeLNWrKA13ntYaTet90imuy59E7fCa5-jd5xKtA8Doyrnu3b0AtD_InoHluOcDLMpF_ezKp6o_laLRolthASkY_G-EaG1wVn31i-Qo5GKp4-cbPAQ0LEqi_c2Rc8TnwlsJ74iaCafsOU46-bcioBE8dCSwMnjVULWkbaH5tPnIs37glb3zw53efHKoZbZreorfiKbU26_fdO2YBbS4qr8L1INQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumber",
+			"value": "7868334930",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "userReferenceId",
+			"value": "d49e4f7c-adf7-480e-8464-4c38f2c2e49d",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "otpReferenceId",
+			"value": "d49e4f7c-adf7-480e-8464-4c38f2c2e49d",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "fullName",
+			"value": "Michael Davis",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "userToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3MzYyNDQ5NDQsImlhdCI6MTczNjI0NDA0NCwianRpIjoiZTM1MDZkMTMtMTkxNy00ODk3LWJiMjQtZDNmNGRkNGVkMmQ4IiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6ImQwZjRlMGRkLTE3NDQtNDM4OS1hZTUyLTMxYzRlZWRjZDk2NSIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiZDNhMDEzZDYtZjZiNS00MzUyLThlNGQtODhkNmIzNmFjYTAwIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsInNhc2FpLWV4cGxvcmUtY29ucGx1cy11c2VyIiwic2FzYWktcGF5LXVzZXIiLCJzYXNhaS1leHBsb3JlLWNvbi11c2VyIiwiZGVmYXVsdC1yb2xlcy1zYXNhaSJdfSwic2NvcGUiOiJvcGVuaWQgZW1haWwgbWlkMSBwcm9maWxlIiwic2lkIjoiZDNhMDEzZDYtZjZiNS00MzUyLThlNGQtODhkNmIzNmFjYTAwIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiWlciLCJuYW1lIjoiUmhvZGVzaWFuIFVzZXIgUmhvZGVzaWFuIFVzZXIiLCJjdXN0b21lcklkIjoiN2MzNzI3ZTMtODQwOC00NmQxLWIxYzUtOTI5ZWU4NDcxNWQ3IiwidGVuYW50SWQiOiJzYXNhaSIsIm1pZCI6IjUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyIsInByZWZlcnJlZF91c2VybmFtZSI6IjdjMzcyN2UzLTg0MDgtNDZkMS1iMWM1LTkyOWVlODQ3MTVkNyIsImdpdmVuX25hbWUiOiJSaG9kZXNpYW4gVXNlciIsImZhbWlseV9uYW1lIjoiUmhvZGVzaWFuIFVzZXIifQ.FniSXZXJUUuItm4AZLKXrkvGqlsv7ltuypTCrCSW-YiHSuByx4NuSE_a_NFm1X-pvKfxji5lJ-pl2JTGLHxchP7vsYF3MkiorEwMBhqsJhef7j-FnDmsDVZ2a9fcBYbEE0xY-bpsxsM5F6PFh-7uj74bcLux-DpRrVlN9jPtzAVezGyK1O_iCqT8GUkTNLC8fcRKLdujjyB1W9MUAN4NEoAj8I5-XTWI32hwogAOYQs-C0rOEpGSM-FjE_9oYf7rRot24CJI67GluaiTx-eu0nJhSwA9yVNSoXncof_K9iJzndCIdIA3IcPZ5DJWq4Lp-nWZlVEdBRHebvo8Q9SanA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "Yjk3rjEsGhemJSyMAXS4",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "forgetPinReferenceId",
+			"value": "4a60cd30-263b-4f3b-bd7b-40263847d3cf",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "emailId",
+			"value": "dn5alsw25t@example.com",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "deviceRegistrationId",
+			"value": "4a60cd30-263b-4f3b-bd7b-40263847d3cf",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "deviceRegistrationToken",
+			"value": "4a60cd30-263b-4f3b-bd7b-40263847d3cf",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "smsServiceNumber",
+			"value": "4a60cd30-263b-4f3b-bd7b-40263847d3cf",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryInstrumentToken",
+			"value": "4a60cd30-263b-4f3b-bd7b-40263847d3cf",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "refreshToken",
+			"value": "eyJhbGciOiJIUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIzY2M5MmNjNy0xYWJmLTRiYzQtOWFkZi01YjlkYTU1NGM3YzkifQ.eyJleHAiOjE3Mzg4MzYwNDQsImlhdCI6MTczNjI0NDA0NCwianRpIjoiY2FlYTY2ODktODJjOC00MzVjLWFlZWMtODNkYThmODdjNWEzIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwic3ViIjoiZDBmNGUwZGQtMTc0NC00Mzg5LWFlNTItMzFjNGVlZGNkOTY1IiwidHlwIjoiUmVmcmVzaCIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiZDNhMDEzZDYtZjZiNS00MzUyLThlNGQtODhkNmIzNmFjYTAwIiwic2NvcGUiOiJvcGVuaWQgZW1haWwgbWlkMSBwcm9maWxlIiwic2lkIjoiZDNhMDEzZDYtZjZiNS00MzUyLThlNGQtODhkNmIzNmFjYTAwIn0.ygBeCBE4UDytwRbrFOcChDRrfZMLm_M95pdBQFV66xw",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "orderId",
+			"value": "174530-6642-486679",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryCustomerId",
+			"value": "aaf5a6a9-b461-44af-8e95-7bb4a1c27427",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "payerCustomerId",
+			"value": "65e5aeac-c53f-4630-ae90-4041df86acb4",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryInstrumentId",
+			"value": "9689b983-5705-4600-89fd-c85f00414c2a",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "payerInstrumentId",
+			"value": "9689b983-5705-4600-89fd-c85f00414c2a",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerInstrumentToken",
+			"value": "3f4fccf7-73da-439e-acfa-7be05aef3386",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "pin",
+			"value": "q5QIP9ENW4qOne763bKwK+G9f1tBhCShpWhC72QkxEqnsJMxphlEjZWTsyl5Y+nUhDgdkOw3E0au5F621zFsU/cKpf63tVX2CAwc+Btv9wsMRilq3js5BE0rltLZk5Sgy2NYp5z7m/CWMVcsGoAIlsNWZXSUGZk/+ku0djGL8RMfhPBUcrNsHMa+MadR007tTjbRHCHOYbt4pGd/QwuktFM7KsGsWwHKNJMhO9XTobLR/C1XElGZKPG05HztlxbG7PKAfrMlRXvo6QPRO8Ry4IFqU5RPgsMpZhsRfxCLrA+J01ssr2yPVzi+gsSQr92BPeukih5Kn5CddX6FQrtBrg==",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "publicKeyAlias",
+			"value": "payment-links",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "ecocash",
+			"value": "ecocash",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "wallet",
+			"value": "wallet",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "remittanceProfile",
+			"value": "remittance",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "dateOfBirth",
+			"value": "2001-05-07",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "postalUK",
+			"value": "HnvCkS8Y",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "firstName",
+			"value": "Dixie",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "middleName",
+			"value": "Test",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "lastname",
+			"value": "Hamill",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "email",
+			"value": "Monte_Ryan71@example.net",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "streetAddress",
+			"value": "Britney Fields",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "suburb",
+			"value": "087 Karson Expressway",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "city",
+			"value": "Wehnermouth",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "customerId",
+			"value": "4f03795f-85c0-46b9-907e-cc4ccef04db0",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "gender",
+			"value": "male",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idDocTypeUK",
+			"value": "passport",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idDocNumberUK",
+			"value": "Fh6AO5f",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NjU3ODU1ODcsImlhdCI6MTc2NTc4NDY4NywianRpIjoiNjI0YjFkMGYtOTgxMC00NTNhLWJkZmMtODM5YTcxZWJmNTZmIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJzYXNhaS1kZXZlbG9wZXItZGFzaGJvYXJkLWNsaWVudCJdLCJzdWIiOiIwZTdhMzczNi04Y2ZlLTRmZWUtYmRmYy1iMjc1MmYyZDAyOGIiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJzYXNhaS1tZXJjaGFudC1kYXNoYm9hcmQtY2xpZW50Iiwic2lkIjoiNjA1Njk1ZTYtOTM1NS00YmI4LTkxM2UtZGRmY2RlNWUyOWMzIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsibWVyY2hhbnQtb3duZXIiXX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIHByb2ZpbGUiLCJhY2NvdW50SWQiOiJiMWZjZTkyMS02YzE5LTQyZTYtOGIxZC03NWM0YjJkMTkwY2UiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwibmFtZSI6IkFua3VyIE0iLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiYW5rdXIubWl0dGFsQGtlbGx0b24uY29tIiwiZ2l2ZW5fbmFtZSI6IkFua3VyIiwiZmFtaWx5X25hbWUiOiJNIiwiZW1haWwiOiJhbmt1ci5taXR0YWxAa2VsbHRvbi5jb20ifQ.B8zGlas8qXdl9PUtKdyng-6GhTVlbxjv4IW1U-ZQS6A0hSLSUWK3EaX68LpUi1nBWTU-qdj-_9yq1oLlOdiitnh_oydB8LsF0leSQqTEqBx0JHJzpiw52uVvIH5NcGTOIRoXaQvzc-wn6q42SSoBXusJfP8z9q884KuC4NAZsrgo2_SNJm_H3y5hkDOH3_hlVGvbwoQC4IMFCw4Y-paQ16PXyRt6T7U-tl4XGfTLIg1SGaFaWx3OJ0CCyX4VTB4ltip2fFMZEm9OgEpheAwlPzBuyHAe5Sq3RQwjXsk6N_cQge8sGTGK466dN7z3w6CDLFFTUBNvnb4uM66TtQSGog",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "requestId",
+			"value": "6788b7b2563efa68e98c1849",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "matching_id",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idDocumentURL",
+			"value": "https://eastorageaccountstaging.blob.core.windows.net/spg-docs-sandbox/sasai%2Fmid-null%2Fcid-519ffa04-6c8b-4a4a-abc4-3149c76e8bcb%2FkycImage%2F3d4351de-9db8-4e03-8ec4-cd286e7978c3?sv=2021-04-10&se=2025-01-13T08%3A19%3A56Z&sr=b&sp=rw&sig=EqHm4ZP0ScHMJ%2F%2FI%2FsCV7Nam7Yw73j5i4uf3we4XAtI%3D",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idPhotoURL",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idAddressURL",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idFutureDate",
+			"value": "2035-04-20",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "rejectedReason",
+			"value": "name-on-the-document-doesnt-match-the-name-you-have-entered",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantUsername",
+			"value": "ankur.mittal@kellton.com",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantPassword",
+			"value": "Ankur@123",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "tenantId",
+			"value": "sasai",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "merchantClientId",
+			"value": "sasai-merchant-dashboard-client",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "provinceSA",
+			"value": "western-cape",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idDocTypeSA",
+			"value": "south-african-passport",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "occupation",
+			"value": "Tester",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "dateOfBirthSA",
+			"value": "1961-06-06",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "postalSA",
+			"value": "972042",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idDocNumberSA",
+			"value": "6UYsaXhv",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "idFutureDateSA",
+			"value": "2048-09-09",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "imageURL",
+			"value": "https://fastly.picsum.photos/id/143/200/300.jpg?hmac=LXGdX9PiyshH-j3_aFp9tazDDPkI0CDtwP-Q4EXBSoA",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "instrumentId",
+			"value": "B5BU3RUA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "instrumentToken",
+			"value": "B5BU3RUA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryId",
+			"value": "8e022e403ee006b0d98a142e68522c98",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "productId",
+			"value": "14",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "calculationId",
+			"value": "68bd81be-2f36-45a2-b1b8-83fe6b32bae1",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "transactionId",
+			"value": "84161842",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "countryGB",
+			"value": "GB",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "countryZW",
+			"value": "ZW",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyGB",
+			"value": "GBP",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyZW",
+			"value": "USD",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "countryIdGB",
+			"value": "232",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "countryIdZW",
+			"value": "246",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyIdGB",
+			"value": "53",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyIdZW",
+			"value": "153",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "countryIdSA",
+			"value": "204",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyIdSA",
+			"value": "181",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerMobileNumberSA",
+			"value": "789575511",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "countrySA",
+			"value": "ZA",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencySA",
+			"value": "ZAR",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "currencyUSD",
+			"value": "USD",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "amountToPaySA",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "eftCode",
+			"value": "eft",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "productGroupId",
+			"value": "5",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "accountIdSA",
+			"value": "61706966",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "nonSasai_mobileNumber",
+			"value": "784585712",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "epochTime",
+			"value": "61706966",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "startEpochTime",
+			"value": "1725148800",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "endEpochTime",
+			"value": "1725148800",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryMobileNumberZWOne",
+			"value": "789124558",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "isdCodeZW",
+			"value": "+263",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "randomId",
+			"value": "89",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "amountRequested",
+			"value": "96",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "requestPayId",
+			"value": "fbaf4845-d7d9-4111-876b-1a3d320f4781",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "customerIdSAuser",
+			"value": "fbaf4845-d7d9-4111-876b-1a3d320f4781",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "customerIdUKuser",
+			"value": "68094ab6-13e5-450c-a99d-7b0a8aab4188",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "customerIdZWuser2",
+			"value": "ef1ebf57-8e9b-4c6c-be89-de72dfd7376c",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "channelUrlForBillGroup",
+			"value": "sendbird_group_channel_428594428_a20f34a96f3e48c64378e5883501665ca63a10ee",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "recentBeneficiaryNumber",
+			"value": "+263789000789",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "splitBillId",
+			"value": "fbaf4845-d7d9-4111-876b-1a3d320f4781",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "linkedAccountId",
+			"value": "61706966",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "reminderCustomerId",
+			"value": "7c3727e3-8408-46d1-b1c5-929ee84715d7",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "epochDate2DaysAhead",
+			"value": "1737550587",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "reminderId",
+			"value": "678e47cec0750c6b887c8776",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryAccountId",
+			"value": "61706966",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberZW",
+			"value": "789124669",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "accountIdZW",
+			"value": "3VXNPZLY",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "amount",
+			"value": "30",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "clientId",
+			"value": "sasai-pay-client",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "AppToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDMxNDY0NDgsImlhdCI6MTc0MzE0NTU0OCwianRpIjoiNDNmZjE2ZmEtNWVkMy00MjFhLTk2ZmEtZTgwMDYzYTg1ZWZiIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6IjQ1NzExODE1LWMwZWYtNGI1NC1iYTE2LWU2NGNjZmMxOWNmOCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiYTU3OWE5ZmItZDhmZi00ZTYyLWE0YzUtODY2MTk5ZDZmZDZjIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsImRlZmF1bHQtcm9sZXMtc2FzYWkiLCJzYXNhaS1wYXktZ3Vlc3QiXX0sInNjb3BlIjoib3BlbmlkIGVtYWlsIG1pZDEgcHJvZmlsZSIsInNpZCI6ImE1NzlhOWZiLWQ4ZmYtNGU2Mi1hNGM1LTg2NjE5OWQ2ZmQ2YyIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJuYW1lIjoiU2FzYWlQYXlHdWVzdFVzZXIiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjQ1NDM1MzItM2RlZS00M2JjLWI0MmUtZDZiNTAzZjdmYmRiIiwiZ2l2ZW5fbmFtZSI6IlNhc2FpUGF5R3Vlc3RVc2VyIiwiZW1haWwiOiJpeGp0d3dhYXhzQGR1bW15LmNvbSJ9.JInSj6JVKEw9I0yI8C5nwn3VYkyYHzvdlQdiOzsBGgMOGsrdLG88effbR1z6UV3MV5RH9yfz9i8awFsDtE-VI7Jlm1DcXyzCwtZoa3xpBuBfc4ahIyMkh6EtY_z0BlJj9ksz-eBAm2BFRlaVCvbsi8yL89j4bVvzy2MrpDND4YKzUXoCXNj8liS6NidIqAysBI8074UO-Hrci2cV8za-1f9TdejQeH7Jl3ikhXYJkngz4IvRhtmuxT3Bm75-0OhX2f1jTIO1OTheoCDXWLPH0_WGVxE7wbam_2oeAvoqb5jVQ3WP-kDgMux-LyI0qrokG42j_pCChDxwfzjjftC9YQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKuserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDMxNDY0NjMsImlhdCI6MTc0MzE0NTU2MywianRpIjoiNjNiMTljMWItZDI5NC00OTc3LWJiYjMtZGM5NGM5NGE2NGYwIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJzYXNhaS1hZG1pbi1kYXNoYm9hcmQtY2xpZW50IiwiYWNjb3VudCJdLCJzdWIiOiI5MWFiYTQ3NS0yZjEwLTRmNDItYTVlNC1mNmZhZDIxNTRjZmEiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJzYXNhaS1wYXktY2xpZW50Iiwic2Vzc2lvbl9zdGF0ZSI6ImQxMDVkOWQzLWI2MmQtNGM4My1iMWZkLWQ1NzAwZWUxNzdjNyIsImFjciI6IjEiLCJhbGxvd2VkLW9yaWdpbnMiOlsiaHR0cHM6Ly9kZXYuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3NhbmRib3guc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3N0YWdpbmcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwOi8vbG9jYWxob3N0OjMwMDAiXSwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbInNhc2FpLXJlbWl0LW9wZXJhdGlvbnMiLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwic2FzYWktcGF5LXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwic2lkIjoiZDEwNWQ5ZDMtYjYyZC00YzgzLWIxZmQtZDU3MDBlZTE3N2M3IiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiR0IiLCJuYW1lIjoiR29yZG9uIE1heWVyIEdvcmRvbiBNYXllciIsImN1c3RvbWVySWQiOiI2MDM0MTczZC1mYWMyLTRmZDYtOWYxOC0zYTU4ODJmN2JlYWYiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjAzNDE3M2QtZmFjMi00ZmQ2LTlmMTgtM2E1ODgyZjdiZWFmIiwiZ2l2ZW5fbmFtZSI6IkdvcmRvbiBNYXllciIsImZhbWlseV9uYW1lIjoiR29yZG9uIE1heWVyIn0.gz6BisM4jL3e3_M1kBTzoAf4FtNORlD94bhU7dReETxtx0uF4L8TlVDAt0QctvNOZj21Oce4n3eB6Ag37bjoSV2yo5G01RD70vzc5pQaspLgR4IB4X0WvjiCYbFd4DXAbKPjIQECw6AGOMWniwCFi87-DexU0oJnJleUsdGNg67NwTNAZ2xoUXrKcWuN30m6oNoExXSJqroR6GCN8AyRBvo7hbkC2VHl-xRh-8EjrFWYCkqUaNWOY2h7si7WMhm7GMNLfWUa6iTT6mOy4qkb6gMPDphV83gs2Af2LVSXJIdmVLJi9zKqeN_9BsXVGNEpZCatBAS8V0nR0CwRDYWzlg",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberSA",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDMxNDY0NjMsImlhdCI6MTc0MzE0NTU2MywianRpIjoiNjNiMTljMWItZDI5NC00OTc3LWJiYjMtZGM5NGM5NGE2NGYwIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJzYXNhaS1hZG1pbi1kYXNoYm9hcmQtY2xpZW50IiwiYWNjb3VudCJdLCJzdWIiOiI5MWFiYTQ3NS0yZjEwLTRmNDItYTVlNC1mNmZhZDIxNTRjZmEiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJzYXNhaS1wYXktY2xpZW50Iiwic2Vzc2lvbl9zdGF0ZSI6ImQxMDVkOWQzLWI2MmQtNGM4My1iMWZkLWQ1NzAwZWUxNzdjNyIsImFjciI6IjEiLCJhbGxvd2VkLW9yaWdpbnMiOlsiaHR0cHM6Ly9kZXYuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3NhbmRib3guc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3N0YWdpbmcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwOi8vbG9jYWxob3N0OjMwMDAiXSwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbInNhc2FpLXJlbWl0LW9wZXJhdGlvbnMiLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwic2FzYWktcGF5LXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwic2lkIjoiZDEwNWQ5ZDMtYjYyZC00YzgzLWIxZmQtZDU3MDBlZTE3N2M3IiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiR0IiLCJuYW1lIjoiR29yZG9uIE1heWVyIEdvcmRvbiBNYXllciIsImN1c3RvbWVySWQiOiI2MDM0MTczZC1mYWMyLTRmZDYtOWYxOC0zYTU4ODJmN2JlYWYiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjAzNDE3M2QtZmFjMi00ZmQ2LTlmMTgtM2E1ODgyZjdiZWFmIiwiZ2l2ZW5fbmFtZSI6IkdvcmRvbiBNYXllciIsImZhbWlseV9uYW1lIjoiR29yZG9uIE1heWVyIn0.gz6BisM4jL3e3_M1kBTzoAf4FtNORlD94bhU7dReETxtx0uF4L8TlVDAt0QctvNOZj21Oce4n3eB6Ag37bjoSV2yo5G01RD70vzc5pQaspLgR4IB4X0WvjiCYbFd4DXAbKPjIQECw6AGOMWniwCFi87-DexU0oJnJleUsdGNg67NwTNAZ2xoUXrKcWuN30m6oNoExXSJqroR6GCN8AyRBvo7hbkC2VHl-xRh-8EjrFWYCkqUaNWOY2h7si7WMhm7GMNLfWUa6iTT6mOy4qkb6gMPDphV83gs2Af2LVSXJIdmVLJi9zKqeN_9BsXVGNEpZCatBAS8V0nR0CwRDYWzlg",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAuserReferenceId",
+			"value": "937cc6c5-76c7-49a3-8c18-96388552b572",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "SAuserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDMxNDI2MzAsImlhdCI6MTc0MzE0MTczMCwianRpIjoiNjAyNTAyYWEtZTNiMy00ZjBlLWJiMjItNWY2NzYyNTliMGFkIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6ImU0ZTVjYTMyLWMxOGItNGM0OS1iZTc3LTNhNmRhMjFiZjE5YSIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiOWMwZjIyYzEtMDNmZC00MjIwLWE1MWYtZTg5MjlmN2FjZmU2IiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsInNhc2FpLXBheS11c2VyIiwiZGVmYXVsdC1yb2xlcy1zYXNhaSJdfSwic2NvcGUiOiJvcGVuaWQgZW1haWwgNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIG1pZDEgcHJvZmlsZSIsInNpZCI6IjljMGYyMmMxLTAzZmQtNDIyMC1hNTFmLWU4OTI5ZjdhY2ZlNiIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJjb3VudHJ5Q29kZSI6IlpBIiwibmFtZSI6IlZlcm9uaWNhIEhlbGxlciBWZXJvbmljYSBIZWxsZXIiLCJjdXN0b21lcklkIjoiNTRiOTdlMGYtMWMwMC00YTRmLWEzNzAtZGQyYmYwZTJhMWE5IiwidGVuYW50SWQiOiJzYXNhaSIsIm1pZCI6IjUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyIsInByZWZlcnJlZF91c2VybmFtZSI6IjU0Yjk3ZTBmLTFjMDAtNGE0Zi1hMzcwLWRkMmJmMGUyYTFhOSIsImdpdmVuX25hbWUiOiJWZXJvbmljYSBIZWxsZXIiLCJmYW1pbHlfbmFtZSI6IlZlcm9uaWNhIEhlbGxlciJ9.gSMaPJ76GWhVi8yExp71DRCASadDKZko398E3H67Lbx31mchi8ujCJty1QXkNKR10qxWyd6PBF0MQCBNmAf3Fiv8WEW3cnxkckdKhl31IEKvD76ww6w702khrzC7UijE1Df4XQJvOEB6aBG0wHKAbsODjKpzwOqxvta8E_nGEawVTLK1HVFWa-S3CTqCrBFE2AAe2J_2HWnGrDGdziwhbOcgMhkf_ZEzfxBzX10N8eQrTHMJxX-VnLLWJPJ4-Avt9ELAjmw8x3_3wDkt2Vv1Imuq63m_b8v1evKWC7Q3JhZbuVxGrA-YB1X0a3u5r9UnFerYUlopTCQt1JqIoAWQdQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "UKuserReferenceId",
+			"value": "0aa29334-da0c-425a-af61-1c57c8afe8fc",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "relationship",
+			"value": "FR",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "transferReason",
+			"value": "EDU",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "fundSource",
+			"value": "SAL",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "card",
+			"value": "card",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "remitPaymentSubType",
+			"value": "remit-pay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "appChannelName",
+			"value": "sasai-super-app",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberUK",
+			"value": "7882848346",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "registeredMobileNumberUK",
+			"value": "7890000789",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryPhone",
+			"value": "+263789124669",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "contactOrigin",
+			"value": "toContact",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "regUKuserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDE4NTg3ODksImlhdCI6MTc0MTg1Nzg4OSwianRpIjoiNTE2ODc3OTItNDhhYy00MjkwLWE4MTctZTRmMDk0ZThlZTcwIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6ImI0OTZkYmYzLTI5YWMtNDhjNC05ZWZjLTczMzQwNTNiYTYxOCIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiNWYzMGM0MmMtNWFiOC00MTgzLThkNDUtMjNhZTZmMWNlOTZlIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsic2FzYWktcmVtaXQtb3BlcmF0aW9ucyIsIm9mZmxpbmVfYWNjZXNzIiwidW1hX2F1dGhvcml6YXRpb24iLCJzYXNhaS1wYXktdXNlciIsInNhc2FpLWV4cGxvcmUtY29uLXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwic2lkIjoiNWYzMGM0MmMtNWFiOC00MTgzLThkNDUtMjNhZTZmMWNlOTZlIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiR0IiLCJuYW1lIjoiQnJpdGlzaCBVc2VyIEJyaXRpc2ggVXNlciIsImN1c3RvbWVySWQiOiI2ODA5NGFiNi0xM2U1LTQ1MGMtYTk5ZC03YjBhOGFhYjQxODgiLCJ0ZW5hbnRJZCI6InNhc2FpIiwibWlkIjoiNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiNjgwOTRhYjYtMTNlNS00NTBjLWE5OWQtN2IwYThhYWI0MTg4IiwiZ2l2ZW5fbmFtZSI6IkJyaXRpc2ggVXNlciIsImZhbWlseV9uYW1lIjoiQnJpdGlzaCBVc2VyIiwiZW1haWwiOiJzcmVlbmF0aHZqKzJAaW1zcy5jby5pbiJ9.nVFrb3jLZ2KTXW7BhGRNkLGSS491pkJWcrlBesy29uP_nkbeLBA1lZmYDP1Tc_NQmc2w60og6KqqX0YvXak1akATxtMQJFg1EITtdr2cjwdf-IRL3z_9CcD6hMFY8wFIMs82rC3S3pRkKGoZYhS1mi3EoH2UQAPwws81DfFAVbEy-FEaPozW029tZrwKea59KJkVnHhpgar9nJqwDocem1IQ1zzo0_QjoyA_HqBv6tB60rEZh5GPWQFX7JKS2VZduXuxvH6DyZ_F1NMR33IQyh0VwcOSrajMzKLwy8lt07FREHFnYPdUXVrW-S89-Ti--Adml7pBqrcjja5RpfPl7Q",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "savedCardId",
+			"value": "8UZT3BTF",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryMobileNumberZWTwo",
+			"value": "789789780",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "chatOrigin",
+			"value": "chatPay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "nameQuery",
+			"value": "dasthagiri ecocash",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberZim",
+			"value": "774222581",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "zimUserReferenceId",
+			"value": "7c3727e3-8408-46d1-b1c5-929ee84715d7",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "zimBeneficiaryUserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDMxNDI3MzUsImlhdCI6MTc0MzE0MTgzNSwianRpIjoiMTk3ZDYxMmItZTQ1MS00ZjE4LTg0ZDctYjA4ZGY5NmNjNjFhIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJhY2NvdW50Il0sInN1YiI6ImQwZjRlMGRkLTE3NDQtNDM4OS1hZTUyLTMxYzRlZWRjZDk2NSIsInR5cCI6IkJlYXJlciIsImF6cCI6InNhc2FpLXBheS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiZWMxZDg3ZGYtOTUwYi00ZjlhLWFlYmMtZDM4MTkxYjIzY2Y5IiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwczovL2Rldi5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc2FuZGJveC5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHBzOi8vc3RhZ2luZy5zYXNhaXBheW1lbnRnYXRld2F5LmNvbSIsImh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsInNhc2FpLWV4cGxvcmUtY29ucGx1cy11c2VyIiwic2FzYWktcGF5LXVzZXIiLCJzYXNhaS1leHBsb3JlLWNvbi11c2VyIiwiZGVmYXVsdC1yb2xlcy1zYXNhaSJdfSwic2NvcGUiOiJvcGVuaWQgZW1haWwgNTI4Njk3NTAtNGU2Zi00YmI5LTlkNDUtY2M0MDFmMGRhMTIzIG1pZDEgcHJvZmlsZSIsInNpZCI6ImVjMWQ4N2RmLTk1MGItNGY5YS1hZWJjLWQzODE5MWIyM2NmOSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJjb3VudHJ5Q29kZSI6IlpXIiwibmFtZSI6IlJob2Rlc2lhbiBVc2VyIFJob2Rlc2lhbiBVc2VyIiwiY3VzdG9tZXJJZCI6IjdjMzcyN2UzLTg0MDgtNDZkMS1iMWM1LTkyOWVlODQ3MTVkNyIsInRlbmFudElkIjoic2FzYWkiLCJtaWQiOiI1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMiLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiI3YzM3MjdlMy04NDA4LTQ2ZDEtYjFjNS05MjllZTg0NzE1ZDciLCJnaXZlbl9uYW1lIjoiUmhvZGVzaWFuIFVzZXIiLCJmYW1pbHlfbmFtZSI6IlJob2Rlc2lhbiBVc2VyIiwiZW1haWwiOiJzcmVlbmF0aHZqKzExQGltc3MuY28uaW4ifQ.ZdLIZ5U-6uM8M4uWwqh5Xh2Eg29FEBUCNYewlT16wsVOwKfywkglwsEbrvfL-BU99THro3L_ejlAs62vL4mRgMe8ebr3JyigvINpUVBsYYL8mRnTvd657hthS4pH38Lq9XWMY3mFkYm_PQSSLgQW1t383SH_hP8udYTVV38C11jxMn2krgkwxqXIcFRuzrueIgLCmzvYp1w0IBGJSfvQLXInFuYpWOnZpa7eKa1Romd-gjQ-CLvWCM_lGhbrBSRR2zOOcfhWtKIe2r8GHy_cv8F5LX3utzDm2JE7ae1ti7XOpWnQPanSS08R1JhERzFmKodor3Qxf9Q8Z4mKR6relA",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "requestPayOrigin",
+			"value": "requestPay",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerUKPhoneNumber",
+			"value": "+447890000789",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "actionResponseOrigin",
+			"value": "actionResponse",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerNameQuery",
+			"value": "british",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "groupChannelUrl",
+			"value": "sendbird_group_channel_544177583_8cc1e17b7cfee5874ba3388b55cbad1c3bab629f",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "groupName",
+			"value": "Test International Split bill Group",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "individual_amount",
+			"value": "33.5",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryNameQuery",
+			"value": "Ecocash User Two",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "reminderOrigin",
+			"value": "setReminder",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "updatedReminderName",
+			"value": "SA Test Updated Reminder",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "recentPeopleOrigin",
+			"value": "allRecentPeople",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "peopleReminderName",
+			"value": "Test People Reminder",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "reminderAmount",
+			"value": "13.00",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "requestIdSA",
+			"value": "67e63b676e6cf1620bbcbef3",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "regUserReferenceId",
+			"value": "fbaf4845-d7d9-4111-876b-1a3d320f4781",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "regSAuserToken",
+			"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICIxWVhKUzd2bDNLbThtM2pKRUs5OVN4T2ljWVhBd2tUX0FnMTlmYUdDWmNZIn0.eyJleHAiOjE3NDMxNDYzODIsImlhdCI6MTc0MzE0NTQ4MiwianRpIjoiOWQ0OTI5YjQtMTIxZC00ZDE2LTgyZTMtMDg0ODFjNjVkOGJmIiwiaXNzIjoiaHR0cHM6Ly9zYW5kYm94LWF1dGhuZXcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20vcmVhbG1zL3Nhc2FpIiwiYXVkIjpbInNhc2FpLWFwaS1jbGllbnQiLCJzYXNhaS1yZW1pdC1jbGllbnQiLCJzYXNhaS1hZG1pbi1kYXNoYm9hcmQtY2xpZW50IiwiYWNjb3VudCJdLCJzdWIiOiJmNWY2MGExYS1jNDRjLTRmNzgtODMwMC0wNDExMmIwZmQxY2MiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJzYXNhaS1wYXktY2xpZW50Iiwic2Vzc2lvbl9zdGF0ZSI6IjRjZTMzZmE1LTc3NjktNDlhMi1iYTk2LTQwZGVkZDZlYTVlYSIsImFjciI6IjEiLCJhbGxvd2VkLW9yaWdpbnMiOlsiaHR0cHM6Ly9kZXYuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3NhbmRib3guc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwczovL3N0YWdpbmcuc2FzYWlwYXltZW50Z2F0ZXdheS5jb20iLCJodHRwOi8vbG9jYWxob3N0OjMwMDAiXSwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbInNhc2FpLXJlbWl0LW9wZXJhdGlvbnMiLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwic2FzYWktcGF5LXVzZXIiLCJkZWZhdWx0LXJvbGVzLXNhc2FpIl19LCJzY29wZSI6Im9wZW5pZCBlbWFpbCA1Mjg2OTc1MC00ZTZmLTRiYjktOWQ0NS1jYzQwMWYwZGExMjMgbWlkMSBwcm9maWxlIiwic2lkIjoiNGNlMzNmYTUtNzc2OS00OWEyLWJhOTYtNDBkZWRkNmVhNWVhIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImNvdW50cnlDb2RlIjoiWkEiLCJuYW1lIjoiU291dGggQWZyaWNhbiBVc2VyIDIgU291dGggQWZyaWNhbiBVc2VyIDIiLCJjdXN0b21lcklkIjoiZmJhZjQ4NDUtZDdkOS00MTExLTg3NmItMWEzZDMyMGY0NzgxIiwidGVuYW50SWQiOiJzYXNhaSIsIm1pZCI6IjUyODY5NzUwLTRlNmYtNGJiOS05ZDQ1LWNjNDAxZjBkYTEyMyIsInByZWZlcnJlZF91c2VybmFtZSI6ImZiYWY0ODQ1LWQ3ZDktNDExMS04NzZiLTFhM2QzMjBmNDc4MSIsImdpdmVuX25hbWUiOiJTb3V0aCBBZnJpY2FuIFVzZXIgMiIsImZhbWlseV9uYW1lIjoiU291dGggQWZyaWNhbiBVc2VyIDIifQ.EAc0PCD5A_48o0kbDCERYi7fmtLsm5k0aVfdFbVdkWyEET59GRbAFk_HnulFfmfMUp8ui0pgfrss2mftEYBiIaOArkLpZddL4pWezgM8DE0njiDJPBOvC2azbtt9EF_CkiFhpJjVRf-E7sKFOgnDNUkWukF0zKZrCENlsQcrK7a7_hs5I35TTLY2j1SgeIBY2uGyPdm-yCYKYDWRDBaBR0IWWIoIby93omDJXz82HbqDrxcSL5nMnD7DZol6yvZJU22MmvzUk1Lepl4N-Nc6BAVRyDEKRTqe8w8LwlDLxy1mtr75DfacZwEnM-UbzgdFxt58OOqh-t8R8R1SguJ2XQ",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryCustomerIdUK",
+			"value": "68094ab6-13e5-450c-a99d-7b0a8aab4188",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "beneficiaryPhoneUK",
+			"value": "+447890000789",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "registeredMobileNumberSA",
+			"value": "789575511",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "payerSAPhoneNumber",
+			"value": "+27789123789",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "encryptedUserPin",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "mobileNumberZW1",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "individual_amountUK",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-01-19T06:54:02.889Z",
+	"_postman_exported_using": "Postman/11.80.4"
+}
